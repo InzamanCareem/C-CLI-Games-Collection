@@ -1,0 +1,12 @@
+# VS Code
+.vscode/
+
+# Compiled executables
+*.exe
+*.out
+
+# GCC output
+*.o
+
+# Compiler
+MYCCOMPILER
